@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashhal Afzal | Software Engineering & AI Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&family=Abril+Fatface&family=DM+Serif+Display&family=Lora:wght@400;700&family=Merriweather:wght@300;700;900&family=Bitter:wght@400;700&family=EB+Garamond:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-ring"></div>
+    </div>
+    <canvas id="galaxyCanvas"></canvas>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="logo">Ashhal Afzal</div>
+            <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="images/ashhal resume.png" download="Ashhal_Afzal_Resume.png" class="cv-btn"><i
+                        class="fas fa-download"></i> Resume</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-label reveal"><span class="dot"></span> Available for Opportunities</div>
+                    <h1 id="heroName" class="reveal">Ashhal Afzal</h1>
+                    <p class="hero-title reveal">Software Engineering Student &bull; Front-End Developer &bull; Future
+                        AI Engineer</p>
+                    <p class="hero-desc reveal">Passionate about crafting modern, responsive web applications and
+                        exploring the frontiers of artificial intelligence. Currently building the future at Aptech
+                        Learning, Karachi.</p>
+                    <div class="hero-btns reveal">
+                        <button class="btn btn-primary" id="viewProjectsBtn"><span>View Projects</span> <i
+                                class="fas fa-arrow-right"></i></button>
+                        <a href="#contact" class="btn btn-outline"><span>Contact Me</span> <i
+                                class="fas fa-envelope"></i></a>
+                        <a href="images/ashhal resume.png" download="Ashhal_Afzal_Resume.png" class="btn btn-ghost"><i
+                                class="fas fa-file-pdf"></i> <span>Download CV</span></a>
+                    </div>
+                    <div class="scroll-indicator"><span>Scroll Down</span><i class="fas fa-chevron-down"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="reveal">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-left reveal">
+                        <div class="about-main-card">
+                            <p>I'm deeply fascinated by the intersection of software engineering and artificial
+                                intelligence. Currently building a rock-solid foundation in full-stack development,
+                                algorithms, and AI fundamentals at Aptech Learning, Karachi.</p>
+                            <div class="about-stats-row">
+                                <div class="about-stat">
+                                    <div class="about-stat-num">4+</div>
+                                    <div class="about-stat-label">Projects</div>
+                                </div>
+                                <div class="about-stat">
+                                    <div class="about-stat-num">8+</div>
+                                    <div class="about-stat-label">Technologies</div>
+                                </div>
+                                <div class="about-stat">
+                                    <div class="about-stat-num">2+</div>
+                                    <div class="about-stat-label">Years Learning</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-vision-card">
+                            <h4><i class="fas fa-eye"></i> My Vision</h4>
+                            <p>Creating intelligent systems and modern web platforms that make a real difference. I
+                                believe in continuous growth, collaboration, and building technology that empowers
+                                people.</p>
+                        </div>
+                    </div>
+                    <div class="about-right reveal">
+                        <div class="about-text">
+                            <p>My career goal is to become a creative AI Engineer who crafts intelligent systems and
+                                modern web platforms. I'm constantly improving my front-end skills and expanding
+                                knowledge in JavaScript, responsive design, and next-gen frameworks.</p>
+                            <p>Passionate about creating digital solutions that are both functional and visually
+                                stunning, I believe in continuous growth, collaboration, and building technology that
+                                makes a real impact.</p>
+                            <div style="margin-top:24px;">
+                                <span class="about-tag"><i class="fas fa-code"></i> Full-Stack</span>
+                                <span class="about-tag"><i class="fas fa-brain"></i> AI Enthusiast</span>
+                                <span class="about-tag"><i class="fas fa-palette"></i> UI/UX</span>
+                                <span class="about-tag"><i class="fas fa-database"></i> Databases</span>
+                                <span class="about-tag"><i class="fas fa-server"></i> Back-End</span>
+                                <span class="about-tag"><i class="fas fa-mobile-alt"></i> Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="container">
+                <h2 class="reveal">Education Journey</h2>
+                <div class="edu-timeline">
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <span class="edu-year">2020 - 2022</span>
+                            <h3 class="edu-title"><span class="edu-icon"><i
+                                        class="fas fa-graduation-cap"></i></span>Matriculation</h3>
+                            <p class="edu-desc">Completed with distinction from Board Examination. Built a strong
+                                academic foundation with focus on science and mathematics.</p>
+                        </div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <span class="edu-year">2022 - 2024</span>
+                            <h3 class="edu-title"><span class="edu-icon"><i class="fas fa-book"></i></span>Intermediate
+                            </h3>
+                            <p class="edu-desc">Completed successfully in Pre-Engineering / Computer Science stream.
+                                Developed analytical thinking and problem-solving skills.</p>
+                        </div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <span class="edu-year">2024 - Present</span>
+                            <h3 class="edu-title"><span class="edu-icon"><i class="fas fa-rocket"></i></span>ACCP
+                                Program</h3>
+                            <p class="edu-desc"><strong>Aptech Learning North Nazimabad, Karachi</strong><br>3-Year
+                                Program — Specialization: Software Engineering & Artificial Intelligence. Currently
+                                studying Advanced Web Dev, AI Fundamentals, Software Design & Databases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="reveal">Technical Arsenal</h2>
+                <div class="skills-chart reveal" id="skillsChart">
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i class="fab fa-html5"></i></span><span
+                                class="skill-name">HTML5</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="95"></div>
+                        </div>
+                        <div class="skill-pct">95%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i
+                                    class="fab fa-css3-alt"></i></span><span class="skill-name">CSS3</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="90"></div>
+                        </div>
+                        <div class="skill-pct">90%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i
+                                    class="fab fa-js-square"></i></span><span class="skill-name">JavaScript</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="85"></div>
+                        </div>
+                        <div class="skill-pct">85%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i class="fab fa-laravel"></i></span><span
+                                class="skill-name">Laravel</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="70"></div>
+                        </div>
+                        <div class="skill-pct">70%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i class="fab fa-php"></i></span><span
+                                class="skill-name">PHP</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="75"></div>
+                        </div>
+                        <div class="skill-pct">75%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i
+                                    class="fas fa-window-maximize"></i></span><span class="skill-name">.NET</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="60"></div>
+                        </div>
+                        <div class="skill-pct">60%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i class="fas fa-hashtag"></i></span><span
+                                class="skill-name">C#</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="65"></div>
+                        </div>
+                        <div class="skill-pct">65%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i
+                                    class="fas fa-database"></i></span><span class="skill-name">SQL</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="80"></div>
+                        </div>
+                        <div class="skill-pct">80%</div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-name-cell"><span class="skill-icon"><i class="fas fa-server"></i></span><span
+                                class="skill-name">MySQL</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-skill="78"></div>
+                        </div>
+                        <div class="skill-pct">78%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2 class="reveal">Featured Projects</h2>
+                <div class="filter-bar reveal">
+                    <button class="filter-pill active" data-filter="all"><span>All</span></button>
+                    <button class="filter-pill" data-filter="Front-End"><span>Front-End</span></button>
+                    <button class="filter-pill" data-filter="Back-End"><span>Back-End</span></button>
+                </div>
+                <div class="projects-grid" id="projectsContainer"></div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="reveal">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info-card reveal">
+                        <h3>Ashhal Afzal</h3>
+                        <p class="contact-slogan">Architecting Intelligent Solutions. Crafting Seamless Experiences.</p>
+
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ashaalsiddiqui@gmail.com"><span>ashaalsiddiqui@gmail.com</span></a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+923488676071"><span>+92 348-8676071</span></a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/Ashhalsiddiqui"
+                                target="_blank"><span>github.com/Ashhalsiddiqui</span></a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fab fa-linkedin-in"></i>
+                            <a href="https://www.linkedin.com/in/ashhal-afzal-69139835b"
+                                target="_blank"><span>linkedin.com/in/ashhal-afzal</span></a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Karachi, Pakistan</span>
+                        </div>
+
+                        <a href="images/ashhal resume.png" download="Ashhal_Afzal_Resume.png" class="resume-download">
+                            <i class="fas fa-file-download"></i>
+                            <span>Download Resume</span>
+                            <i class="fas fa-arrow-right" style="margin-left:auto;font-size:.8rem;"></i>
+                        </a>
+
+                        <div class="contact-socials">
+                            <a href="https://github.com/Ashhalsiddiqui" target="_blank" class="social-circle"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/ashhal-afzal-69139835b" target="_blank"
+                                class="social-circle"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://wa.me/923488676071" target="_blank" class="social-circle"><i
+                                    class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-card reveal">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="nameInput" placeholder=" " required>
+                                <label for="nameInput">Full Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="emailInput" placeholder=" " required>
+                                <label for="emailInput">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subjectInput" placeholder=" " required>
+                                <label for="subjectInput">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="messageInput" placeholder=" " required></textarea>
+                                <label for="messageInput">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                                <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,15 1440,30 L1440,0 L0,0 Z" fill="var(--bg)" />
+        </svg>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Ashhal Afzal</div>
+                    <p>Passionate Software & AI student building tomorrow's intelligent solutions with today's
+                        technologies.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <p><a href="#home">Home</a></p>
+                    <p><a href="#about">About</a></p>
+                    <p><a href="#education">Education</a></p>
+                    <p><a href="#skills">Skills</a></p>
+                    <p><a href="#projects">Projects</a></p>
+                </div>
+                <div>
+                    <h4>Expertise</h4>
+                    <p>Front-End Development</p>
+                    <p>Back-End Systems</p>
+                    <p>Database Design</p>
+                    <p>AI Integration</p>
+                    <p>Responsive UI/UX</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope" style="color:var(--accent);margin-right:8px;"></i>
+                        ashaalsiddiqui@gmail.com</p>
+                    <p style="margin-top:8px;"><i class="fas fa-phone"
+                            style="color:var(--accent);margin-right:8px;"></i>+92 348-8676071</p>
+                    <p style="margin-top:8px;"><i class="fab fa-github"
+                            style="color:var(--accent);margin-right:8px;"></i> /Ashhalsiddiqui</p>
+                    <p style="margin-top:8px;"><i class="fab fa-linkedin"
+                            style="color:var(--accent);margin-right:8px;"></i> /in/ashhal-afzal</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 Ashhal Afzal &mdash; All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal"><i class="fas fa-times"></i></button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
